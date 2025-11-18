@@ -1,0 +1,23 @@
+{
+  "name": "@fewu-swg/fewu-extended-helpers",
+  "version": "1.0.0",
+  "description": "Extended helper functions for fewu themes",
+  "license": "GPL-2.0-only",
+  "author": "0xarch",
+  "type": "module",
+  "main": "dist/index.mjs",
+  "types": "dist/index.d.mts",
+  "scripts": {
+    "prepublish": "rm dist/ -r; pnpm tsc"
+  },
+  "keywords": [],
+  "packageManager": "pnpm@10.22.0",
+  "publishConfig": {
+    "access": "public"
+  },
+  "devDependencies": {
+    "@fewu-swg/abstract-types": "^1.4.1",
+    "@types/node": "^24.10.1",
+    "typescript": "^5.9.3"
+  }
+}
